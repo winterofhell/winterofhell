@@ -1,52 +1,43 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:1e3c72,50:2a0845,100:590c30&text=winterofhell&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Game%20Developer%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Phaser&descAlignY=58&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:000000,100:1c1c1c&text=winterofhell&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=game%20dev%20%2F%20typescript%20%2F%20phaser&descAlignY=60&descSize=14" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Game+Developer;TypeScript+%26+Phaser+4;Learning+Pixel+Art" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=9E9E9E&center=true&vCenter=true&width=460&lines=making+games+in+phaser+4;typescript+all+the+way;slowly+learning+pixel+art" />
 
 </div>
 
-### About me
+### about
 
-- Building games with **Phaser 4** + **TypeScript**
-- Currently learning **pixel art**
-- Interested in game architecture, tooling and rendering
+making games with phaser 4 and typescript.
+learning pixel art on the side, still bad at it but getting there.
+mostly into what's under the hood: architecture, tooling, rendering.
 
-### Tech stack
+### stack
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Phaser](https://img.shields.io/badge/Phaser-1A1A2E?style=for-the-badge&logo=phaser&logoColor=8DDDFF)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Aseprite](https://img.shields.io/badge/Aseprite-7F1CB6?style=for-the-badge&logo=aseprite&logoColor=white)
+![typescript](https://img.shields.io/badge/typescript-000000?style=flat-square&logo=typescript&logoColor=white)
+![javascript](https://img.shields.io/badge/javascript-000000?style=flat-square&logo=javascript&logoColor=white)
+![phaser](https://img.shields.io/badge/phaser-000000?style=flat-square&logo=phaser&logoColor=white)
+![node](https://img.shields.io/badge/node-000000?style=flat-square&logo=nodedotjs&logoColor=white)
+![vite](https://img.shields.io/badge/vite-000000?style=flat-square&logo=vite&logoColor=white)
+![git](https://img.shields.io/badge/git-000000?style=flat-square&logo=git&logoColor=white)
+![aseprite](https://img.shields.io/badge/aseprite-000000?style=flat-square&logo=aseprite&logoColor=white)
 
 </div>
 
-### Stats
+### stats
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=winterofhell&theme=tokyonight&hide_border=true&background=0D1117" />
+<img src="https://streak-stats.demolab.com?user=winterofhell&hide_border=true&background=0D1117&stroke=2A2A2A&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=8B8B8B&dates=5A5A5A" />
 
-<br>
+<br><br>
 
-[![fedora-optimizations](https://img.shields.io/badge/fedora--optimizations-repo-1A1A2E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/winterofhell/fedora-optimizations)
-![Stars](https://img.shields.io/github/stars/winterofhell/fedora-optimizations?style=for-the-badge&color=58A6FF&labelColor=1A1A2E)
-![Last Commit](https://img.shields.io/github/last-commit/winterofhell/fedora-optimizations?style=for-the-badge&color=58A6FF&labelColor=1A1A2E)
-
-</div>
-
-### Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/winterofhell)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/winterofhell)
+[![fedora-optimizations](https://img.shields.io/badge/fedora--optimizations-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/winterofhell/fedora-optimizations)
+![stars](https://img.shields.io/github/stars/winterofhell/fedora-optimizations?style=flat-square&color=2A2A2A&labelColor=000000&label=stars)
+![last commit](https://img.shields.io/github/last-commit/winterofhell/fedora-optimizations?style=flat-square&color=2A2A2A&labelColor=000000&label=last%20commit)
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:590c30,50:2a0845,100:1e3c72&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:1c1c1c,100:000000&section=footer" />
