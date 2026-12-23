@@ -2,15 +2,17 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:000000,100:1c1c1c&text=winterofhell&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=game%20dev%20%2F%20typescript%20%2F%20phaser&descAlignY=60&descSize=14" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=9E9E9E&center=true&vCenter=true&width=460&lines=making+games+in+phaser+4;typescript+all+the+way;slowly+learning+pixel+art" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=9E9E9E&center=true&vCenter=true&width=460&lines=typescript+enjoyer;c%23+student;pretty+good+at+pixel+art" />
 
 </div>
 
 ### about
 
-making games with phaser 4 and typescript.
-learning pixel art on the side, still bad at it but getting there.
-mostly into what's under the hood: architecture, tooling, rendering.
+im 20. second year on my own game and its a huge one<br>
+sometimes i make stuff for the community too..
+
+4 years of ts, learning c# now<br>
+nixos and fedora are my fav distros, but theres a win11 install too
 
 ### stack
 
